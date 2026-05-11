@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   HERO
+========================= */
+.seccion-hero {
+    position: relative;
+    height: 73vh;
+
+    background: url("../../assets/fondo_hero.jpeg") no-repeat center center;
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    font-family: 'Segoe UI', sans-serif;
+    color: var(--blanco-nieve);
+}
+
+/* CAPA OSCURA */
+.capa-oscura {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+    );
+}
+
+/* CONTENIDO */
+.contenido-hero {
+    position: relative;
+    max-width: 900px;
+    padding: 20px;
+
+    animation: subirSuave 1.5s ease-out forwards;
+}
+
+/* TITULO */
+.seccion-hero h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.escritura {
+    font-family: 'Dancing Script', cursive;
+    font-size: 6rem;
+    color: var(--amarillo-sol);
+}
+
+/* TEXTO */
+.seccion-hero p {
+    font-size: 1.3rem;
+    margin-bottom: 35px;
+    color: var(--gris-claro);
+}
+
+/* BOTONES */
+.contenedor-botones {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.boton-principal {
+    background: var(--verde-oscuro);
+    border: none;
+    padding: 16px 32px;
+    font-size: 1rem;
+    color: var(--blanco-nieve);
+    border-radius: 40px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-principal:hover {
+    background: var(--amarillo-sol);
+}
+
+.boton-secundario {
+    background: transparent;
+    border: 2px solid var(--blanco-nieve);
+    padding: 16px 32px;
+    font-size: 1rem;
+    color: var(--blanco-nieve);
+    border-radius: 40px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-secundario:hover {
+    background: var(--blanco-nieve);
+    color: black;
+}
+
+/* ANIMACION */
+@keyframes subirSuave {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .seccion-hero {
+        height: auto;
+        padding: 100px 20px 60px;
+    }
+
+    .seccion-hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .escritura {
+        font-size: 3rem;
+    }
+
+    .contenedor-botones {
+        flex-direction: column;
+        align-items: center;
+    }
+}

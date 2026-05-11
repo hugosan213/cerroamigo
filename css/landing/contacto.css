@@ -1,0 +1,169 @@
+.contenedor-contacto {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  gap: 30px;
+
+  padding: 80px 60px;
+
+  /* FONDO */
+  background:
+    linear-gradient(
+      rgba(20, 70, 40, 0.88),
+      rgba(15, 55, 35, 0.9)
+    ),
+    url('/CERRO_FINAL/assets/fondo3.jpg');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  color: white;
+
+  position: relative;
+  overflow: hidden;
+}
+
+/* EFECTO SUAVE */
+.contenedor-contacto::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(255,255,255,0.08),
+      transparent 40%
+    );
+
+  pointer-events: none;
+}
+
+/* CONTENIDO ENCIMA */
+.contenedor-contacto{
+    transition: transform 0.1s linear;
+    will-change: transform;
+}
+
+/* LIMITA ANCHO */
+.contenedor-contacto .logo,
+.contenedor-contacto .texto-contacto {
+  flex: 0 1 500px;
+}
+
+/* =========================
+   LOGO
+========================= */
+.logo img {
+  max-width: 450px;
+  width: 100%;
+
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,0.5));
+}
+
+/* =========================
+   CONTACTO
+========================= */
+.texto-contacto {
+  background: rgba(255,255,255,0.10);
+
+  padding: 30px;
+
+  margin-right: 10px;
+  
+  width: 20px;
+  border-radius: 20px;
+
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.texto-contacto h1 {
+  margin-bottom: 20px;
+
+  font-size: 32px;
+}
+
+/* =========================
+   LINKS
+========================= */
+.texto-contacto a {
+  color: white;
+
+  text-decoration: none;
+
+  display: block;
+
+  margin: 12px 0;
+
+  transition: 0.3s ease;
+}
+
+.texto-contacto a:hover {
+  color: #f1c40f;
+
+  transform: translateX(5px);
+}
+
+/* =========================
+   ANIMACIONES
+========================= */
+.logo,
+.texto-contacto {
+  opacity: 1;
+
+  transform: translateY(0);
+
+  transition: 0.8s ease;
+}
+
+/* ANIMACIÓN OPCIONAL */
+.logo.animar,
+.texto-contacto.animar {
+  animation: fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp {
+
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+
+  .contenedor-contacto {
+    flex-direction: column;
+
+    text-align: center;
+
+    padding: 50px 20px;
+  }
+
+  .logo img {
+    max-width: 280px;
+  }
+
+  .texto-contacto {
+    width: 100%;
+  }
+
+  .texto-contacto h1 {
+    font-size: 26px;
+  }
+
+}

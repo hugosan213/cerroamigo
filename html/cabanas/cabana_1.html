@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva tu Cabaña</title>
+
+    <link rel="stylesheet" href="../../css/navbar.css">
+    <link rel="stylesheet" href="../../css/cabanas/cabanas.css">
+    <link rel="stylesheet" href="../../css/footer.css">
+</head>
+    
+<body>
+
+    <!--Componentes--> 
+    <div id="navbar"></div>
+    
+    <main class="contenedor">
+
+        <!-- HERO -->
+        <section class="seccion-hero">
+
+            <!-- GALERÍA -->
+            <div class="contenedor-galeria">
+
+                <div class="contenedor-miniaturas">
+
+                    <button class="flecha-miniatura arriba">
+                        ▲
+                    </button>
+
+                    <div class="lista-miniaturas">
+
+                        <img src="../../assets/cabana_1/1_cabana_1.jpg" class="miniatura activa" onclick="mostrarSlidePrincipal(0)">
+                        <img src="../../assets/cabana_1/2_cabana_1.jpg" class="miniatura" onclick="mostrarSlidePrincipal(1)">
+                        <img src="../../assets/cabana_1/3_cabana_1.jpg" class="miniatura" onclick="mostrarSlidePrincipal(2)">
+                        <img src="../../assets/cabana_1/4_cabana_1.jpg" class="miniatura" onclick="mostrarSlidePrincipal(3)">
+                        <img src="../../assets/cabana_1/5_cabana_1.jpg" class="miniatura" onclick="mostrarSlidePrincipal(4)">
+                        <img src="../../assets/cabana_1/6_cabana_1.jpg" class="miniatura" onclick="mostrarSlidePrincipal(5)">
+                        <img src="../../assets/cabana_1/7_cabana_1.jpg" class="miniatura" onclick="mostrarSlidePrincipal(6)">
+                        <img src="../../assets/cabana_1/8_cabana_1.jpg" class="miniatura" onclick="mostrarSlidePrincipal(7)">
+                        <img src="../../assets/cabana_1/9_cabana_1.jpg" class="miniatura" onclick="mostrarSlidePrincipal(8)">
+                        <img src="../../assets/cabana_1/10_cabana_1.jpg" class="miniatura" onclick="mostrarSlidePrincipal(9)">
+                        <img src="../../assets/cabana_1/11_cabana_1.jpg" class="miniatura" onclick="mostrarSlidePrincipal(10)">
+                        <img src="../../assets/cabana_1/12_cabana_1.jpg" class="miniatura" onclick="mostrarSlidePrincipal(11)">
+                        <img src="../../assets/cabana_1/13_cabana_1.jpg" class="miniatura" onclick="mostrarSlidePrincipal(12)">
+
+                    </div>
+
+                    <button class="flecha-miniatura abajo">
+                        ▼
+                    </button>
+
+                </div>
+
+                <!-- CARRUSEL -->
+                <div class="carrusel-principal">
+
+                    <div class="slide-carrusel">
+
+                        <img src="../../assets/cabana_1/1_cabana_1.jpg" class="activa">
+                        <img src="../../assets/cabana_1/2_cabana_1.jpg">
+                        <img src="../../assets/cabana_1/3_cabana_1.jpg">
+                        <img src="../../assets/cabana_1/4_cabana_1.jpg">
+                        <img src="../../assets/cabana_1/5_cabana_1.jpg">
+                        <img src="../../assets/cabana_1/6_cabana_1.jpg">
+                        <img src="../../assets/cabana_1/7_cabana_1.jpg">
+                        <img src="../../assets/cabana_1/8_cabana_1.jpg">
+                        <img src="../../assets/cabana_1/9_cabana_1.jpg">
+                        <img src="../../assets/cabana_1/10_cabana_1.jpg">
+                        <img src="../../assets/cabana_1/11_cabana_1.jpg">
+                        <img src="../../assets/cabana_1/12_cabana_1.jpg">
+                        <img src="../../assets/cabana_1/13_cabana_1.jpg">
+
+                    </div>
+
+                    <button class="anterior" onclick="cambiarSlide(-1)">
+                        ❮
+                    </button>
+
+                    <button class="siguiente" onclick="cambiarSlide(1)">
+                        ❯
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- TARJETA LATERAL -->
+            <aside class="tarjeta-reserva">
+
+                <div class="parte-superior-tarjeta">
+
+                    <h2>Cabaña 1</h2>
+
+                    <p class="precio">
+                        $90.000 <span>/ noche</span>
+                    </p>
+
+                    <div class="etiquetas">
+                        <span>🏔️ Vista a las montañas</span>
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <!-- SERVICIOS -->
+                <ul class="servicios">
+
+                    <li>✔️ Wi-Fi de alta velocidad</li>
+                    <li>✔️ Calefacción a gas</li>
+                    <li>✔️ Cocina completa</li>
+                    <li>✔️ Estacionamiento gratuito</li>
+
+                </ul>
+
+                <hr>
+
+                <!-- DESCRIPCIÓN -->
+                <div class="descripcion-cabana">
+
+                    <h3>Una experiencia única</h3>
+
+                    <p>
+                        Disfruta de una vista panorámica inigualable hacia las montañas.
+                        Nuestras cabañas están ubicadas en un entorno natural ideal para descansar.
+                    </p>
+
+                </div>
+
+                <hr>
+
+                <!-- BOTÓN -->
+                <button class="btn-abrir-modal" onclick="abrirModal()">
+                    Consultar
+                </button>
+
+            </aside>
+
+        </section>
+
+<!-- TABLA COMPLETA TARIFAS -->
+<div class="tabla-tarifas-completa">
+
+    <h3>Tarifas Generales</h3>
+
+    <div class="tabla-responsive">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th rowspan="2">
+                        N° de Personas
+                    </th>
+
+                    <th colspan="2">
+                        🔥 Semana Santa 2026
+                    </th>
+
+                    <th colspan="2">
+                        🍂 Marzo 2026
+                    </th>
+
+                    <th colspan="2">
+                        ❄️ Abril a Junio 2025
+                    </th>
+
+                    <th colspan="2">
+                        🔥 Julio 2026
+                    </th>
+
+                    <th colspan="2">
+                        ❄️ Agosto al 19 Diciembre 2025
+                    </th>
+
+                    <th colspan="2">
+                        🍂 20 al 31 Diciembre 2025
+                    </th>
+
+                </tr>
+
+                <tr>
+
+                    <th>Cab. 1 y 3</th>
+                    <th>Cab. 2</th>
+
+                    <th>Cab. 1 y 3</th>
+                    <th>Cab. 2</th>
+
+                    <th>Cab. 1 y 3</th>
+                    <th>Cab. 2</th>
+
+                    <th>Cab. 1 y 3</th>
+                    <th>Cab. 2</th>
+
+                    <th>Cab. 1 y 3</th>
+                    <th>Cab. 2</th>
+
+                    <th>Cab. 1 y 3</th>
+                    <th>Cab. 2</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>2 Personas</td>
+
+                    <td>$90.000</td>
+                    <td>$100.000</td>
+
+                    <td>$80.000</td>
+                    <td>$90.000</td>
+
+                    <td>$60.000</td>
+                    <td>$70.000</td>
+
+                    <td>$100.000</td>
+                    <td>$110.000</td>
+
+                    <td>$60.000</td>
+                    <td>$70.000</td>
+
+                    <td>$70.000</td>
+                    <td>$80.000</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>3 Personas</td>
+
+                    <td>$95.000</td>
+                    <td>$105.000</td>
+
+                    <td>$90.000</td>
+                    <td>$100.000</td>
+
+                    <td>$65.000</td>
+                    <td>$75.000</td>
+
+                    <td>$110.000</td>
+                    <td>$120.000</td>
+
+                    <td>$65.000</td>
+                    <td>$75.000</td>
+
+                    <td>$75.000</td>
+                    <td>$85.000</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>4 Personas</td>
+
+                    <td>$100.000</td>
+                    <td>$110.000</td>
+
+                    <td>$100.000</td>
+                    <td>$110.000</td>
+
+                    <td>$70.000</td>
+                    <td>$80.000</td>
+
+                    <td>$120.000</td>
+                    <td>$130.000</td>
+
+                    <td>$70.000</td>
+                    <td>$80.000</td>
+
+                    <td>$80.000</td>
+                    <td>$90.000</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>5 Personas</td>
+
+                    <td>$105.000</td>
+                    <td>$115.000</td>
+
+                    <td>$110.000</td>
+                    <td>$120.000</td>
+
+                    <td>$80.000</td>
+                    <td>$90.000</td>
+
+                    <td>$130.000</td>
+                    <td>$140.000</td>
+
+                    <td>$75.000</td>
+                    <td>$85.000</td>
+
+                    <td>$85.000</td>
+                    <td>$95.000</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>6 Personas</td>
+
+                    <td>$110.000</td>
+                    <td>$120.000</td>
+
+                    <td>$120.000</td>
+                    <td>$130.000</td>
+
+                    <td>$90.000</td>
+                    <td>$100.000</td>
+
+                    <td>$140.000</td>
+                    <td>$150.000</td>
+
+                    <td>$80.000</td>
+                    <td>$90.000</td>
+
+                    <td>$90.000</td>
+                    <td>$100.000</td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+        <!-- OTRAS CABAÑAS -->
+        <section class="otras-cabanas">
+
+            <h3>Nuestras Cabañas</h3>
+
+            <div class="grilla-cabanas">
+
+                <!-- CABAÑA 2 -->
+                <article class="tarjeta-cabana sombra-tarjeta">
+
+                    <div class="imagen-tarjeta">
+                        <img src="../../assets/cabana_2/1_cabana_2.jpg">
+                    </div>
+
+                    <div class="contenido-tarjeta">
+
+                        <h4>Cabaña 2</h4>
+
+                        <p>
+                            Ubicada entre bosques y montañas.
+                        </p>
+
+                        <div class="pie-tarjeta">
+
+                            <span class="capacidad">
+                                👥 1-6 Huéspedes
+                            </span>
+
+                            <a href="cabana_2.html" class="btn-ver">
+                                Ver más
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- CABAÑA 3 -->
+                <article class="tarjeta-cabana sombra-tarjeta">
+
+                    <div class="imagen-tarjeta">
+                        <img src="../../assets/cabana_3/1_cabana_3.jpg">
+                    </div>
+
+                    <div class="contenido-tarjeta">
+
+                        <h4>Cabaña 3</h4>
+
+                        <p>
+                            Perfecta para disfrutar en familia.
+                        </p>
+
+                        <div class="pie-tarjeta">
+
+                            <span class="capacidad">
+                                👥 2-6 Huéspedes
+                            </span>
+
+                            <a href="../cabanas/cabana_3.html" class="btn-ver">
+                                Ver más
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- MODAL -->
+    <div class="modal-contacto" id="modalContacto">
+
+        <div class="contenido-modal">
+
+            <button class="cerrar-modal" onclick="cerrarModal()">
+                ✕
+            </button>
+
+            <div class="seccion-contacto">
+
+                <h3>¡Consulta ahora!</h3>
+
+                <form id="formularioContacto">
+
+                    <input type="text" placeholder="Tu nombre" required>
+
+                    <input type="email" placeholder="E-mail" required>
+
+                    <div class="metodo-contacto">
+
+                        <label class="boton-radio">
+                            <input type="radio" name="metodo" checked>
+                            WhatsApp
+                        </label>
+
+                        <label class="boton-radio">
+                            <input type="radio" name="metodo">
+                            Teléfono
+                        </label>
+
+                    </div>
+
+                    <div class="input-telefono">
+
+                        <span class="bandera">
+                            🇦🇷 +54
+                        </span>
+
+                        <input type="text" placeholder="9 (área) XXXXXXX">
+
+                    </div>
+
+                    <textarea placeholder="Consulta" rows="4"></textarea>
+
+                    <button type="submit" class="btn-enviar">
+                        ENVIAR CONSULTA
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="footer"></div>
+
+    <script src="../../js/navbar.js"></script>
+    <script src="../../js/cabanas/galeria_cabanas.js"></script>
+    <script src="../../js/footer.js"></script>
+
+    <script>
+        // Desde la cabaña, el footer está un nivel arriba
+        cargarFooter("../footer.html");
+    </script>
+
+</body>
+
+</html>

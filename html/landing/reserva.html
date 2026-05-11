@@ -1,0 +1,44 @@
+<div class="reserva">
+
+    <h2>Reserva tu estadía</h2>
+ <!-- CSS de reserva -->
+    <link rel="stylesheet" href="../../css/landing/reserva.css">
+
+    <form id="formReserva">
+
+        <!-- NOMBRE -->
+        <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" placeholder="Tu nombre" required>
+        </div>
+
+        <!-- ENTRADA -->
+        <div class="campo">
+            <label for="entrada">Entrada</label>
+            <input type="text" id="entrada" placeholder="Seleccionar fecha" required>
+        </div>
+
+        <!-- SALIDA -->
+        <div class="campo">
+            <label for="salida">Salida</label>
+            <input type="text" id="salida" placeholder="Seleccionar fecha" required>
+        </div>
+
+        <!-- ADULTOS -->
+        <div class="campo">
+            <label for="adultos">Personas</label>
+            <input type="number" id="adultos" min="1" value="1" required>
+        </div>
+
+        <!-- CABAÑA -->
+        <div class="campo">
+            <label for="cabaña">Cabaña</label>
+            <input type="number" id="cabaña" min="0" max="3">
+        </div>
+
+        <!-- BOTÓN -->
+        <button type="submit">Reservar por WhatsApp</button>
+
+    </form>
+
+</div>
